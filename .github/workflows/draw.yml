@@ -1,0 +1,31 @@
+# redraws the page when the project list changes, and once a day for the "Lately" line
+name: Draw the page
+on:
+  push:
+    branches: [main]
+    paths: [projects.txt, 'draw/**', package-lock.json]
+  schedule:
+    - cron: '20 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: draw
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npm run draw
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git add README.md img
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Redraw the page'
+          git push

@@ -1,0 +1,29 @@
+twice told
+old stories, told again as you scroll. kafka in folding paper, in pencil and in watercolour.
+https://twice-told.vercel.app
+picture: book
+
+reverie
+an e-reader that plays music to match the mood of the page. built on readest.
+https://github.com/muq-s1d/reverie
+picture: sound
+
+the counting house
+a banker for monopoly nights with a real board. it keeps the money, the rent and the deeds.
+https://monopoly-manage.vercel.app
+picture: houses
+
+terrain matching
+finding a place from the shape of the ground alone. a neural network, and where it fails.
+terrain-matching.md
+picture: map
+
+type coach
+measures how fast you really type, and shows the words that slow you down.
+https://github.com/muq-s1d/type-coach
+picture: keys
+
+wavebind
+move your desktop with a wave of the hand, through a webcam. linux first.
+https://github.com/muq-s1d/wavebind
+picture: hand
