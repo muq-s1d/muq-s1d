@@ -14,8 +14,8 @@ https://monopoly-manage.vercel.app
 picture: houses
 
 terrain matching
-finding a place from the shape of the ground alone. a neural network, and where it fails.
-terrain-matching.md
+finding a place from the shape of the ground alone, with a neural network. private, so ask me about it.
+https://github.com/muq-s1d
 picture: map
 
 type coach
